@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samruddhi - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Samruddhi.</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#profiles">Profiles</a></li>
+                <li><a href="#leetcode">LeetCode</a></li>
+                <li><a href="#practice">Practice</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" class="btn btn-primary nav-resume-btn">Resume</a></li>
+                <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="highlight">Samruddhi</span></h1>
+                <h2 class="typing-text"></h2>
+                <p>I am a Computer Science Engineering student passionate about building impactful solutions. I enjoy working on real-world projects, learning new technologies, and exploring AI and software development.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#" class="btn btn-outline"><i class="fas fa-download"></i> Resume</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-placeholder">
+                    <img src="Gemini_Generated_Image_.png" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LeetCode Stats Section -->
+    <section id="leetcode" class="leetcode-stats">
+        <div class="container">
+            <h2 class="section-title">LeetCode Stats</h2>
+            <div id="leetcode-loading" class="loading-text">Fetching data...</div>
+            <div id="leetcode-error" class="error-text" style="display: none;">Failed to load stats.</div>
+            <div id="leetcode-container" class="stats-grid" style="display: none;">
+                <div class="stat-card total">
+                    <div class="stat-value" id="total-solved">0</div>
+                    <div class="stat-label">Total Solved</div>
+                </div>
+                <div class="stat-card rating">
+                    <div class="stat-value" id="contest-rating">0</div>
+                    <div class="stat-label">Contest Rating</div>
+                </div>
+                <div class="stat-card easy">
+                    <div class="stat-value" id="easy-solved">0</div>
+                    <div class="stat-label">Easy</div>
+                </div>
+                <div class="stat-card medium">
+                    <div class="stat-value" id="medium-solved">0</div>
+                    <div class="stat-label">Medium</div>
+                </div>
+                <div class="stat-card hard">
+                    <div class="stat-value" id="hard-solved">0</div>
+                    <div class="stat-label">Hard</div>
+                </div>
+            </div>
+            <div class="refresh-container">
+                <button id="refresh-stats" class="btn btn-outline btn-sm"><i class="fas fa-sync-alt"></i> Refresh</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Programming</h3>
+                    <p>C++, Java, JavaScript</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Web Development</h3>
+                    <p>HTML, CSS, React (basic)</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-server"></i>
+                    <h3>Concepts</h3>
+                    <p>Data Structures, APIs, System Design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="profiles" class="profiles">
+        <div class="container">
+            <h2 class="section-title">Coding Practice & Blogs</h2>
+            <div class="skills-grid">
+                <a href="https://leetcode.com/u/samruddhi_hande/" target="_blank" class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <h3>LeetCode</h3>
+                    <p>Problem Solving</p>
+                </a>
+                <a href="https://www.codechef.com/users/samu_27" target="_blank" class="skill-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>CodeChef</h3>
+                    <p>Competitive Programming</p>
+                </a>
+                <a href="https://github.com/Samruddhi-hande" target="_blank" class="skill-card">
+                    <i class="fab fa-github"></i>
+                    <h3>GitHub</h3>
+                    <p>Projects & Repos</p>
+                </a>
+
+            </div>
+        </div>
+    </section>
+    <section id="practice" class="practice-tracker">
+        <div class="container">
+            <h2 class="section-title">Practice & Consistency</h2>
+            
+            <div class="practice-layout">
+                <!-- Heatmap Side -->
+                <div class="heatmap-container">
+                    <div class="heatmap-header">
+                        <h3>Activity Heatmap</h3>
+                        <div class="streak-badge"><i class="fas fa-fire"></i> <span id="streak-count">0</span> Day Streak</div>
+                    </div>
+                    <div id="heatmap-grid" class="heatmap-grid">
+                        <!-- Squares generated by JS -->
+                    </div>
+                    <div class="heatmap-legend">
+                        <span>Less</span>
+                        <div class="legend-box level-0"></div>
+                        <div class="legend-box level-1"></div>
+                        <div class="legend-box level-2"></div>
+                        <div class="legend-box level-3"></div>
+                        <span>More</span>
+                    </div>
+                </div>
+
+                <!-- Questions Side -->
+                <div class="questions-container">
+                    <h3>Recent Practice</h3>
+                    <div class="questions-list">
+                        <div class="question-card">
+                            <div class="question-header">
+                                <h4>Two Sum</h4>
+                                <span class="badge badge-easy">Easy</span>
+                            </div>
+                            <p>Find two numbers that add up to a specific target.</p>
+                            <div class="question-tags">
+                                <span>Array</span><span>HashMap</span>
+                            </div>
+                            <a href="#" class="btn btn-outline btn-sm">View Solution</a>
+                        </div>
+                        <div class="question-card">
+                            <div class="question-header">
+                                <h4>Longest Substring...</h4>
+                                <span class="badge badge-medium">Medium</span>
+                            </div>
+                            <p>Find the length of the longest substring without repeating characters.</p>
+                            <div class="question-tags">
+                                <span>String</span><span>Sliding Window</span>
+                            </div>
+                            <a href="#" class="btn btn-outline btn-sm">View Solution</a>
+                        </div>
+                        <div class="question-card">
+                            <div class="question-header">
+                                <h4>Binary Search</h4>
+                                <span class="badge badge-easy">Easy</span>
+                            </div>
+                            <p>Search for a target value within a sorted array.</p>
+                            <div class="question-tags">
+                                <span>Binary Search</span>
+                            </div>
+                            <a href="#" class="btn btn-outline btn-sm">View Solution</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Warehouse Management System</h3>
+                        <p>A comprehensive system to manage inventory, track shipments, and optimize warehouse
+                            operations efficiently.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="btn btn-outline"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Navigation App for Railway Stations</h3>
+                        <p>An application designed to help passengers easily navigate through complex railway stations,
+                            find platforms, and locate amenities.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="btn btn-outline"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Image Insight AI App</h3>
+                        <p>An AI-powered application that analyzes images to provide insights, detect objects, and
+                            extract meaningful information.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-outline"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="btn btn-outline"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Your Email">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Your Message"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div id="form-status" class="form-status"></div>
+                </form>
+                <div class="social-links">
+                    <h3>Connect with me</h3>
+                    <div class="social-icons">
+                        <a href="https://github.com/Samruddhi-hande" target="_blank" aria-label="GitHub"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/samruddhi-hande-68361b26a" target="_blank"
+                            aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="mailto:samruddhih454@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Samruddhi. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
